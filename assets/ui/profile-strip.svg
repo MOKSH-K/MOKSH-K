@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="112" viewBox="0 0 1280 112">
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#39ff88" stroke-opacity=".045"/></pattern></defs>
+<rect x="1" y="1" width="1278" height="110" rx="10" fill="#09110c" stroke="#285739"/>
+<rect x="1" y="1" width="1278" height="110" rx="10" fill="url(#grid)"/>
+<path d="M425 18V94M850 18V94" stroke="#285739"/>
+<g font-family="monospace">
+<text x="26" y="33" fill="#39ff88" font-size="11" letter-spacing="2">01 / EDUCATION</text>
+<text x="26" y="66" fill="#effff3" font-size="18" font-weight="bold">NMIT · CSE</text>
+<text x="26" y="87" fill="#9ab5a1" font-size="12">B.Tech · First Year · Bengaluru</text>
+<text x="454" y="33" fill="#39ff88" font-size="11" letter-spacing="2">02 / BUILDING</text>
+<text x="454" y="66" fill="#effff3" font-size="18" font-weight="bold">Full-stack &amp; Backend</text>
+<text x="454" y="87" fill="#9ab5a1" font-size="12">Python · Databases · Authentication</text>
+<text x="879" y="33" fill="#39ff88" font-size="11" letter-spacing="2">03 / EXPLORING</text>
+<text x="879" y="66" fill="#effff3" font-size="18" font-weight="bold">AI/ML · RAG · Security</text>
+<text x="879" y="87" fill="#9ab5a1" font-size="12">LLMs · Cybersecurity · Open to collaboration</text>
+</g>
+</svg>
