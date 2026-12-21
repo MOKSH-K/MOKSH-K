@@ -1,22 +1,22 @@
-<!-- Profile README — built in a terminal / green-on-black visual system -->
+<!-- Profile README — multicolour terminal visual system -->
 
 <div align="center">
 
-<img src="assets/profile-hero.svg" width="100%" alt="Moksh Karamchandani — green terminal code rain profile banner" />
+<img src="assets/profile-hero.svg" width="100%" alt="Moksh Karamchandani — multicolour terminal code portrait" />
 
 <br />
 
-<a href="https://www.linkedin.com/in/moksh-karamchandani-1b8714420/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/MOKSH-K?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-161b22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories" /></a>
-<a href="mailto:mokshnvn@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-39FF88?style=for-the-badge&logo=gmail&logoColor=black" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/moksh-karamchandani-1b8714420/"><img src="https://img.shields.io/badge/LinkedIn-Connect-263A63?style=for-the-badge&logo=linkedin&logoColor=45D6FF" alt="LinkedIn" /></a>
+<a href="https://github.com/MOKSH-K?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-20283A?style=for-the-badge&logo=github&logoColor=B69CFF" alt="GitHub repositories" /></a>
+<a href="mailto:mokshnvn@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-49351F?style=for-the-badge&logo=gmail&logoColor=FFC66D" alt="Email" /></a>
 
 <br /><br />
 
-<img src="assets/ui/profile-strip.svg" width="100%" alt="Education, current work and areas being explored" />
+<img src="assets/ui/profile-strip.svg" width="100%" alt="Education, current work and areas being explored in cyan, violet and amber" />
 
 <br />
 
-<img src="https://komarev.com/ghpvc/?username=MOKSH-K&style=for-the-badge&color=16834a&label=PROFILE+VIEWS" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=MOKSH-K&style=for-the-badge&color=35445E&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
 
@@ -115,12 +115,12 @@ Hackathon project at **Bits2Wave**. Contributed to frontend development and UI/U
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=MOKSH-K&show_icons=true&theme=transparent&hide_border=true&title_color=39FF88&icon_color=39FF88&text_color=c9d1d9&bg_color=060a08" width="49%" alt="GitHub statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MOKSH-K&layout=compact&theme=transparent&hide_border=true&title_color=39FF88&text_color=c9d1d9&bg_color=060a08" width="49%" alt="Most used languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=MOKSH-K&show_icons=true&theme=transparent&hide_border=true&title_color=45D6FF&icon_color=B69CFF&text_color=E8EEF9&bg_color=0B0F19" width="49%" alt="GitHub statistics" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MOKSH-K&layout=compact&theme=transparent&hide_border=true&title_color=B69CFF&text_color=E8EEF9&bg_color=0B0F19" width="49%" alt="Most used languages" />
 
-<img src="https://streak-stats.demolab.com?user=MOKSH-K&theme=transparent&hide_border=true&ring=39FF88&fire=39FF88&currStreakLabel=39FF88&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&background=060a08" width="80%" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=MOKSH-K&theme=transparent&hide_border=true&ring=FFC66D&fire=FF8F8F&currStreakLabel=45D6FF&sideLabels=A8B4C9&currStreakNum=E8EEF9&sideNums=E8EEF9&dates=7F8EA8&background=0B0F19" width="80%" alt="GitHub contribution streak" />
 
-<img src="https://github-profile-trophy.vercel.app/?username=MOKSH-K&theme=matrix&no-frame=true&no-bg=true&row=1&column=6" width="100%" alt="GitHub trophies" />
+<img src="https://github-profile-trophy.vercel.app/?username=MOKSH-K&theme=onedark&no-frame=true&no-bg=true&row=1&column=6" width="100%" alt="GitHub trophies" />
 
 <img src="https://raw.githubusercontent.com/MOKSH-K/MOKSH-K/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake" />
 
