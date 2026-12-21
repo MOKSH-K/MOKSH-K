@@ -2,26 +2,7 @@
 
 <div align="center">
 
-<table>
-<tr>
-<td width="34%" align="center" valign="middle">
-<img src="https://avatars.githubusercontent.com/u/86196239?v=4" width="300" alt="Moksh Karamchandani" />
-</td>
-<td width="66%" valign="middle">
-
-<p><code>moksh@dev:~$ whoami</code></p>
-
-<h1>MOKSH KARAMCHANDANI</h1>
-
-<p><strong>Full Stack Developer</strong> · Software Developer</p>
-<p><strong>AI/ML Enthusiast</strong> · Cybersecurity Enthusiast</p>
-
-<p><code>&gt; Building, breaking, and learning beyond the code.</code></p>
-<p><sub> BENGALURU, INDIA · NMIT · OPEN TO COLLABORATION</sub></p>
-
-</td>
-</tr>
-</table>
+<img src="assets/profile-hero.svg" width="100%" alt="Green terminal-style developer profile banner" />
 
 <br />
 
