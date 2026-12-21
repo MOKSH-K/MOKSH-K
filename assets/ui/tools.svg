@@ -1,12 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="250" viewBox="0 0 640 250">
-  <defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#39ff88" stroke-opacity=".08"/></pattern></defs>
-  <rect x="1" y="1" width="638" height="248" rx="14" fill="#080d0a" stroke="#285739"/><rect x="1" y="1" width="638" height="248" rx="14" fill="url(#grid)"/>
-  <text x="26" y="34" fill="#39ff88" font-family="monospace" font-size="12" letter-spacing="3">04 / DAILY TOOLCHAIN</text>
-  <g font-family="monospace" text-anchor="middle">
-    <rect x="24" y="60" width="132" height="112" rx="9" fill="#0d1911" stroke="#32744a"/><path d="M59 93L80 111L59 129M100 129H119" fill="none" stroke="#f0fff4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><text x="90" y="153" fill="#39ff88" font-size="12">GIT</text>
-    <rect x="178" y="60" width="132" height="112" rx="9" fill="#0d1911" stroke="#32744a"/><path d="M244 86C230 86 222 96 222 108C222 120 230 130 244 130C258 130 266 120 266 108C266 96 258 86 244 86Z" fill="none" stroke="#f0fff4" stroke-width="3"/><text x="244" y="153" fill="#39ff88" font-size="12">GITHUB</text>
-    <rect x="332" y="60" width="132" height="112" rx="9" fill="#0d1911" stroke="#32744a"/><rect x="365" y="86" width="66" height="39" rx="4" fill="none" stroke="#f0fff4" stroke-width="3"/><path d="M374 98H422M374 108H408" stroke="#39ff88" stroke-width="3"/><text x="398" y="153" fill="#39ff88" font-size="12">VS CODE</text>
-    <rect x="486" y="60" width="130" height="112" rx="9" fill="#0d1911" stroke="#32744a"/><path d="M520 92L551 128L582 92" fill="none" stroke="#f0fff4" stroke-width="4" stroke-linejoin="round"/><text x="551" y="153" fill="#39ff88" font-size="12">VERCEL</text>
-  </g>
-  <path d="M25 194H615" stroke="#285739"/><text x="26" y="220" fill="#9db6a3" font-family="monospace" font-size="13">Version control  /  Development  /  Deployment</text>
-</svg>
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#7AA7FF" stroke-opacity=".1"/></pattern></defs>
+<rect x="1" y="1" width="638" height="248" rx="14" fill="#0E1523" stroke="#35445E"/><rect x="1" y="1" width="638" height="248" rx="14" fill="url(#grid)"/>
+<text x="26" y="34" fill="#FFC66D" font-family="monospace" font-size="12" letter-spacing="3">04 / DAILY TOOLCHAIN</text>
+<g font-family="monospace" text-anchor="middle">
+<rect x="24" y="60" width="132" height="112" rx="9" fill="#302319" stroke="#FFC66D"/><path d="M59 93L80 111L59 129M100 129H119" fill="none" stroke="#FFC66D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><text x="90" y="153" fill="#E8EEF9" font-size="12">GIT</text>
+<rect x="178" y="60" width="132" height="112" rx="9" fill="#202A3A" stroke="#A8B4C9"/><path d="M244 86C230 86 222 96 222 108C222 120 230 130 244 130C258 130 266 120 266 108C266 96 258 86 244 86Z" fill="none" stroke="#E8EEF9" stroke-width="3"/><text x="244" y="153" fill="#E8EEF9" font-size="12">GITHUB</text>
+<rect x="332" y="60" width="132" height="112" rx="9" fill="#172943" stroke="#7AA7FF"/><rect x="365" y="86" width="66" height="39" rx="4" fill="none" stroke="#7AA7FF" stroke-width="3"/><path d="M374 98H422M374 108H408" stroke="#45D6FF" stroke-width="3"/><text x="398" y="153" fill="#E8EEF9" font-size="12">VS CODE</text>
+<rect x="486" y="60" width="130" height="112" rx="9" fill="#251E3D" stroke="#B69CFF"/><path d="M520 92L551 128L582 92" fill="none" stroke="#B69CFF" stroke-width="4" stroke-linejoin="round"/><text x="551" y="153" fill="#E8EEF9" font-size="12">VERCEL</text>
+</g><path d="M25 194H615" stroke="#35445E"/><text x="26" y="220" fill="#A8B4C9" font-family="monospace" font-size="13">Version control  /  Development  /  Deployment</text></svg>
