@@ -1,12 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="250" viewBox="0 0 640 250">
-  <defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#39ff88" stroke-opacity=".08"/></pattern></defs>
-  <rect x="1" y="1" width="638" height="248" rx="14" fill="#080d0a" stroke="#285739"/><rect x="1" y="1" width="638" height="248" rx="14" fill="url(#grid)"/>
-  <text x="26" y="34" fill="#39ff88" font-family="monospace" font-size="12" letter-spacing="3">01 / LANGUAGES</text>
-  <g font-family="monospace" text-anchor="middle">
-    <rect x="24" y="58" width="132" height="112" rx="9" fill="#0d1911" stroke="#32744a"/><text x="90" y="123" fill="#f0fff4" font-size="42" font-weight="bold">C</text><text x="90" y="150" fill="#39ff88" font-size="11">LOW-LEVEL</text>
-    <rect x="178" y="58" width="132" height="112" rx="9" fill="#0d1911" stroke="#32744a"/><text x="244" y="123" fill="#f0fff4" font-size="36" font-weight="bold">Py</text><text x="244" y="150" fill="#39ff88" font-size="11">PYTHON</text>
-    <rect x="332" y="58" width="132" height="112" rx="9" fill="#0d1911" stroke="#32744a"/><text x="398" y="123" fill="#f0fff4" font-size="34" font-weight="bold">JS</text><text x="398" y="150" fill="#39ff88" font-size="11">JAVASCRIPT</text>
-    <rect x="486" y="58" width="130" height="112" rx="9" fill="#0d1911" stroke="#32744a"/><text x="551" y="123" fill="#f0fff4" font-size="32" font-weight="bold">SQL</text><text x="551" y="150" fill="#39ff88" font-size="11">QUERIES</text>
-  </g>
-  <path d="M25 194H615" stroke="#285739"/><text x="26" y="220" fill="#9db6a3" font-family="monospace" font-size="13">C  /  Python  /  JavaScript  /  SQL</text>
-</svg>
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#7AA7FF" stroke-opacity=".1"/></pattern></defs>
+<rect x="1" y="1" width="638" height="248" rx="14" fill="#0E1523" stroke="#35445E"/><rect x="1" y="1" width="638" height="248" rx="14" fill="url(#grid)"/>
+<text x="26" y="34" fill="#45D6FF" font-family="monospace" font-size="12" letter-spacing="3">01 / LANGUAGES</text>
+<g font-family="monospace" text-anchor="middle">
+<rect x="24" y="58" width="132" height="112" rx="9" fill="#14283A" stroke="#45D6FF"/><text x="90" y="123" fill="#E8EEF9" font-size="42" font-weight="bold">C</text><text x="90" y="150" fill="#45D6FF" font-size="11">LOW-LEVEL</text>
+<rect x="178" y="58" width="132" height="112" rx="9" fill="#302719" stroke="#FFC66D"/><text x="244" y="123" fill="#E8EEF9" font-size="36" font-weight="bold">Py</text><text x="244" y="150" fill="#FFC66D" font-size="11">PYTHON</text>
+<rect x="332" y="58" width="132" height="112" rx="9" fill="#241D3A" stroke="#B69CFF"/><text x="398" y="123" fill="#E8EEF9" font-size="34" font-weight="bold">JS</text><text x="398" y="150" fill="#B69CFF" font-size="11">JAVASCRIPT</text>
+<rect x="486" y="58" width="130" height="112" rx="9" fill="#142B29" stroke="#6EE7B7"/><text x="551" y="123" fill="#E8EEF9" font-size="32" font-weight="bold">SQL</text><text x="551" y="150" fill="#6EE7B7" font-size="11">QUERIES</text>
+</g><path d="M25 194H615" stroke="#35445E"/><text x="26" y="220" fill="#A8B4C9" font-family="monospace" font-size="13">C  /  Python  /  JavaScript  /  SQL</text></svg>
