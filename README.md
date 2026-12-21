@@ -12,6 +12,10 @@
 
 <br /><br />
 
+<img src="assets/ui/profile-strip.svg" width="100%" alt="Education, current work and areas being explored" />
+
+<br />
+
 <img src="https://komarev.com/ghpvc/?username=MOKSH-K&style=for-the-badge&color=16834a&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
