@@ -1,60 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="520" viewBox="0 0 1280 520" role="img" aria-labelledby="title desc">
-<title id="title">Moksh Karamchandani — developer profile</title>
-<desc id="desc">Dark terminal profile banner with a multicolour code portrait and developer identity.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="520" viewBox="0 0 1280 520" role="img" aria-labelledby="t d">
+<title id="t">Moksh — green terminal profile</title><desc id="d">A cinematic black and green terminal screen with cascading code and a glowing abstract developer silhouette.</desc>
 <defs>
- <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#7AA7FF" stroke-opacity=".09"/></pattern>
- <linearGradient id="frame" x1="0" x2="1"><stop stop-color="#45D6FF"/><stop offset=".52" stop-color="#B69CFF"/><stop offset="1" stop-color="#FFC66D"/></linearGradient>
- <linearGradient id="name" x1="0" x2="1"><stop stop-color="#45D6FF"/><stop offset=".52" stop-color="#B69CFF"/><stop offset="1" stop-color="#FFC66D"/></linearGradient>
- <linearGradient id="portraitFill" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102A3C"/><stop offset=".55" stop-color="#20203D"/><stop offset="1" stop-color="#34253E"/></linearGradient>
- <clipPath id="portrait">
-   <ellipse cx="278" cy="190" rx="85" ry="102"/>
-   <path d="M137 444C151 355 198 316 242 304L244 270H312L315 304C362 318 405 356 420 444Z"/>
- </clipPath>
+ <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#1cff72" stroke-opacity=".07"/></pattern>
+ <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00ff70" stop-opacity=".25"/><stop offset="1" stop-color="#00ff70" stop-opacity="0"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#00ff70" stop-opacity=".25"/><stop offset="1" stop-color="#00ff70" stop-opacity="0"/></radialGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="13"/></filter>
+ <linearGradient id="edge" x1="0" x2="1"><stop stop-color="#00ff70"/><stop offset=".5" stop-color="#0b7c3a"/><stop offset="1" stop-color="#00ff70"/></linearGradient>
 </defs>
-<style>
- @keyframes blink{50%{opacity:0}} @keyframes slide{from{transform:translateY(-200px)}to{transform:translateY(420px)}}
- .cursor{animation:blink 1s steps(1) infinite}.codeflow{animation:slide 11s linear infinite}
- @media(prefers-reduced-motion:reduce){.cursor,.codeflow{animation:none}}
-</style>
-<rect x="1" y="1" width="1278" height="518" rx="14" fill="#0B0F19" stroke="url(#frame)" stroke-width="2"/>
-<rect x="2" y="42" width="1276" height="476" fill="url(#grid)"/>
-<path d="M15 1H1265a14 14 0 0 1 14 14v27H1V15A14 14 0 0 1 15 1Z" fill="#151D2D"/>
-<path d="M1 42H1279" stroke="#35445E"/>
-<circle cx="25" cy="21" r="5" fill="#FF8F8F"/><circle cx="44" cy="21" r="5" fill="#FFC66D"/><circle cx="63" cy="21" r="5" fill="#6EE7B7"/>
-<text x="84" y="26" fill="#A8B4C9" font-family="monospace" font-size="13">moksh@dev: ~/profile</text>
-<text x="1250" y="26" text-anchor="end" fill="#7AA7FF" font-family="monospace" font-size="12">bash · 1280x520</text>
-
-<!-- Code-built portrait -->
-<rect x="27" y="57" width="510" height="432" rx="11" fill="#0E1727" stroke="#35445E"/>
-<g clip-path="url(#portrait)">
- <rect x="95" y="74" width="370" height="390" fill="url(#portraitFill)"/>
- <g class="codeflow" font-family="monospace" font-size="13" opacity=".92">
-  <text x="100" y="105" fill="#45D6FF">01001101 01001111 01001011 01010011 01001000</text>
-  <text x="100" y="138" fill="#B69CFF">const build = () =&gt; learn();</text>
-  <text x="100" y="171" fill="#FFC66D">git commit -m "keep building"</text>
-  <text x="100" y="204" fill="#6EE7B7">while (curious) { explore(); }</text>
-  <text x="100" y="237" fill="#45D6FF">SELECT * FROM ideas WHERE shipped = true;</text>
-  <text x="100" y="270" fill="#B69CFF">python · javascript · sql · react</text>
-  <text x="100" y="303" fill="#FFC66D">01000100 01100101 01110110 01100101 01101100</text>
-  <text x="100" y="336" fill="#6EE7B7">git push origin main</text>
-  <text x="100" y="369" fill="#45D6FF">print("hello, world")</text>
-  <text x="100" y="402" fill="#B69CFF">return curiosity;</text>
-  <text x="100" y="435" fill="#FFC66D">01000011 01001111 01000100 01000101</text>
- </g>
- <path d="M278 88C228 88 193 128 193 188C193 238 218 270 244 287L242 310C200 322 157 354 137 444H420C400 354 356 322 315 310L313 287C339 270 363 238 363 188C363 128 328 88 278 88Z" fill="none" stroke="#E8EEF9" stroke-opacity=".35" stroke-width="2"/>
- <path d="M198 158C213 105 244 79 281 79C323 79 350 108 360 158" fill="none" stroke="url(#frame)" stroke-width="8" stroke-linecap="round"/>
- <path d="M242 310L244 287M315 310L313 287" stroke="#45D6FF" stroke-width="2"/>
+<rect x="1" y="1" width="1278" height="518" rx="15" fill="#030906" stroke="#168b45" stroke-width="2"/>
+<rect x="2" y="43" width="1276" height="474" fill="url(#grid)"/>
+<path d="M15 1H1265a14 14 0 0 1 14 14v28H1V15A14 14 0 0 1 15 1Z" fill="#0b1710"/><path d="M1 43H1279" stroke="#168b45"/>
+<circle cx="25" cy="22" r="5" fill="#ff625e"/><circle cx="44" cy="22" r="5" fill="#ffc04d"/><circle cx="63" cy="22" r="5" fill="#00df70"/>
+<text x="85" y="27" fill="#8ab89a" font-family="monospace" font-size="13">moksh@dev: ~/profile</text><text x="1248" y="27" text-anchor="end" fill="#3c8c5a" font-family="monospace" font-size="12">SYSTEM ONLINE</text>
+<!-- code columns -->
+<g font-family="monospace" font-size="13" opacity=".8">
+ <g fill="#16b95b"><text x="38" y="82">01001101</text><text x="38" y="117">const build()</text><text x="38" y="152">git status</text><text x="38" y="187">return true;</text><text x="38" y="222">01001011</text><text x="38" y="257">while (learn)</text><text x="38" y="292">deploy --prod</text><text x="38" y="327">01010011</text><text x="38" y="362">debug();</text><text x="38" y="397">git push</text><text x="38" y="432">01001000</text></g>
+ <g fill="#39ff88"><text x="430" y="95">import curiosity</text><text x="430" y="130">def solve(problem):</text><text x="430" y="165">  learn()</text><text x="430" y="200">  build()</text><text x="430" y="235">  improve()</text><text x="430" y="270">01000100 01000101 01010110</text><text x="430" y="305">SELECT * FROM ideas;</text><text x="430" y="340">const future = create();</text><text x="430" y="375">01000011 01001111 01000100</text><text x="430" y="410">push(origin, main)</text></g>
+ <g fill="#147c40"><text x="870" y="88">01001001 01001110 01000111</text><text x="870" y="123">npm run build</text><text x="870" y="158">server.listen()</text><text x="870" y="193">auth.verify()</text><text x="870" y="228">db.connect()</text><text x="870" y="263">01001100 01000101 01000001</text><text x="870" y="298">ship(); repeat();</text><text x="870" y="333">python main.py</text><text x="870" y="368">git commit</text><text x="870" y="403">01010010 01001110</text></g>
 </g>
-<rect x="27" y="57" width="510" height="432" rx="11" fill="none" stroke="url(#frame)" stroke-opacity=".7"/>
-<text x="50" y="470" fill="#45D6FF" font-family="monospace" font-size="12" letter-spacing="2">moksh@dev:~$ <tspan class="cursor">_</tspan></text>
-
-<!-- Right pane -->
-<text x="602" y="112" fill="#45D6FF" font-family="monospace" font-size="14" letter-spacing="3">HELLO, WORLD. I'M</text>
-<text x="598" y="190" fill="#E8EEF9" font-family="Arial,sans-serif" font-size="59" font-weight="700">MOKSH</text>
-<text x="598" y="255" fill="url(#name)" font-family="Arial,sans-serif" font-size="57" font-weight="700">KARAMCHANDANI</text>
-<rect x="602" y="286" width="82" height="4" rx="2" fill="url(#frame)"/>
-<text x="602" y="335" fill="#A8B4C9" font-family="monospace" font-size="18">Full Stack Developer  /  Software Developer</text>
-<text x="602" y="375" fill="#A8B4C9" font-family="monospace" font-size="18">AI/ML Enthusiast  /  Cybersecurity Enthusiast</text>
-<text x="602" y="438" fill="#FFC66D" font-family="monospace" font-size="17">&gt; Building, breaking, and learning beyond the code.</text>
-<text x="602" y="476" fill="#7AA7FF" font-family="monospace" font-size="12">BENGALURU, INDIA · NMIT · OPEN TO COLLABORATION</text>
+<!-- central abstract code silhouette -->
+<ellipse cx="650" cy="285" rx="250" ry="205" fill="url(#halo)" filter="url(#blur)"/>
+<path d="M650 112C575 112 527 172 527 250C527 314 563 354 597 370L589 400C507 419 454 455 438 502H862C846 455 793 419 711 400L703 370C737 354 773 314 773 250C773 172 725 112 650 112Z" fill="#06130b" stroke="#1cff72" stroke-width="2.5" stroke-opacity=".85"/>
+<path d="M535 223C553 148 596 116 650 116C704 116 747 148 765 223" fill="none" stroke="#39ff88" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+<g font-family="monospace" font-size="15" font-weight="bold" text-anchor="middle">
+ <text x="650" y="206" fill="#b6ffc9">01001101 01001111</text><text x="650" y="242" fill="#39ff88">BUILD / DEBUG / LEARN</text><text x="650" y="278" fill="#b6ffc9">01001011 01000001</text><text x="650" y="314" fill="#39ff88">const mindset = "curious";</text><text x="650" y="350" fill="#b6ffc9">01010011 01001000</text>
+</g>
+<rect x="29" y="463" width="1222" height="1" fill="#168b45" opacity=".8"/>
+<text x="50" y="493" fill="#39ff88" font-family="monospace" font-size="12" letter-spacing="2">moksh@dev:~$ <tspan fill="#d7ffe2">Building, breaking, and learning beyond the code.</tspan></text>
 </svg>
