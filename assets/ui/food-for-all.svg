@@ -1,1 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="140" viewBox="0 0 1000 140"><defs><pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#7AA7FF" stroke-opacity=".08"/></pattern></defs><rect x="1" y="1" width="998" height="138" rx="12" fill="#211828" stroke="#FF8F8F" stroke-opacity=".85"/><rect x="1" y="1" width="998" height="138" rx="12" fill="url(#g)"/><rect x="24" y="23" width="4" height="94" rx="2" fill="#FF8F8F"/><text x="48" y="33" fill="#FF8F8F" font-family="monospace" font-size="12" letter-spacing="2">02 / HACK4SDG · UI / UX</text><text x="48" y="78" fill="#E8EEF9" font-family="Arial,sans-serif" font-size="34" font-weight="bold">FOOD FOR ALL</text><text x="48" y="108" fill="#A8B4C9" font-family="monospace" font-size="14">Frontend development · User interface · Experience design</text><g fill="none" stroke="#FFC66D" stroke-width="2"><circle cx="770" cy="69" r="30" stroke-opacity=".8"/><path d="M752 69h36M770 51v36"/><circle cx="870" cy="69" r="30" stroke="#6EE7B7"/><path d="M856 69l10 10 20-22" stroke="#6EE7B7" stroke-width="3"/></g><text x="970" y="125" text-anchor="end" fill="#A8B4C9" font-family="monospace" font-size="10">TEAM CONTRIBUTION</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="180" viewBox="0 0 1000 180">
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#7AA7FF" stroke-opacity=".08"/></pattern></defs>
+<rect x="1" y="1" width="998" height="178" rx="12" fill="#211828" stroke="#FF8F8F" stroke-opacity=".85"/>
+<rect x="1" y="1" width="998" height="178" rx="12" fill="url(#grid)"/>
+<rect x="24" y="23" width="4" height="134" rx="2" fill="#FF8F8F"/>
+<text x="48" y="34" fill="#FF8F8F" font-family="monospace" font-size="12" letter-spacing="2">02 / HACK4SDG · FRONTEND &amp; UI/UX</text>
+<text x="48" y="79" fill="#E8EEF9" font-family="Arial,sans-serif" font-size="31" font-weight="bold">FOOD FOR ALL</text>
+<text x="48" y="106" fill="#A8B4C9" font-family="monospace" font-size="12">Surplus food → safe intake → people fed</text>
+<text x="48" y="137" fill="#FFB86B" font-family="monospace" font-size="11">PREDICT · RESCUE · FEED</text>
+<g font-family="monospace" font-size="10" text-anchor="middle">
+<rect x="380" y="57" width="112" height="48" rx="6" fill="#14283A" stroke="#45D6FF"/><text x="436" y="77" fill="#E8EEF9">RESTAURANT</text><text x="436" y="91" fill="#A8B4C9" font-size="8">surplus food</text>
+<path d="M492 81H510" stroke="#45D6FF" stroke-width="2"/><path d="M505 76l5 5-5 5" fill="none" stroke="#45D6FF" stroke-width="2"/>
+<rect x="512" y="57" width="112" height="48" rx="6" fill="#241D3A" stroke="#B69CFF"/><text x="568" y="77" fill="#E8EEF9">FORECAST</text><text x="568" y="91" fill="#A8B4C9" font-size="8">ML + context</text>
+<path d="M624 81H642" stroke="#B69CFF" stroke-width="2"/><path d="M637 76l5 5-5 5" fill="none" stroke="#B69CFF" stroke-width="2"/>
+<rect x="644" y="57" width="112" height="48" rx="6" fill="#302719" stroke="#FFC66D"/><text x="700" y="77" fill="#E8EEF9">DARK STORE</text><text x="700" y="91" fill="#A8B4C9" font-size="8">safety check-in</text>
+<path d="M756 81H774" stroke="#FFC66D" stroke-width="2"/><path d="M769 76l5 5-5 5" fill="none" stroke="#FFC66D" stroke-width="2"/>
+<rect x="776" y="42" width="184" height="38" rx="6" fill="#142B27" stroke="#6EE7B7"/><text x="868" y="58" fill="#E8EEF9">NIGHT-SHIFT ORDERS</text><text x="868" y="70" fill="#A8B4C9" font-size="8">11 PM – 5 AM</text>
+<rect x="776" y="91" width="184" height="38" rx="6" fill="#302719" stroke="#FFB86B"/><text x="868" y="107" fill="#E8EEF9">NGO DONATIONS</text><text x="868" y="119" fill="#A8B4C9" font-size="8">claim · collect · deliver</text>
+<path d="M756 81H765V61H776M765 81V110H776" fill="none" stroke="#6EE7B7" stroke-width="2"/>
+</g>
+</svg>

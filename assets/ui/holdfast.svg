@@ -1,1 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="140" viewBox="0 0 1000 140"><defs><pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#7AA7FF" stroke-opacity=".08"/></pattern></defs><rect x="1" y="1" width="998" height="138" rx="12" fill="#19182B" stroke="#B69CFF" stroke-opacity=".85"/><rect x="1" y="1" width="998" height="138" rx="12" fill="url(#g)"/><rect x="24" y="23" width="4" height="94" rx="2" fill="#B69CFF"/><text x="48" y="33" fill="#B69CFF" font-family="monospace" font-size="12" letter-spacing="2">03 / BITS2WAVE · UI / UX</text><text x="48" y="82" fill="#E8EEF9" font-family="monospace" font-size="35" font-weight="bold">HOLDFAST</text><text x="50" y="108" fill="#A8B4C9" font-family="monospace" font-size="13">HACKATHON PROJECT  /  FRONTEND CONTRIBUTION</text><g transform="translate(790 32)" fill="none" stroke="#B69CFF" stroke-width="2"><rect x="0" y="0" width="150" height="72" rx="8" stroke-opacity=".7"/><path d="M18 22H132M18 36H111M18 50H125" stroke="#45D6FF" stroke-opacity=".8"/><circle cx="130" cy="22" r="5" fill="#FFC66D" stroke="none"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="180" viewBox="0 0 1000 180">
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#7AA7FF" stroke-opacity=".08"/></pattern></defs>
+<rect x="1" y="1" width="998" height="178" rx="12" fill="#19182B" stroke="#B69CFF" stroke-opacity=".85"/>
+<rect x="1" y="1" width="998" height="178" rx="12" fill="url(#grid)"/>
+<rect x="24" y="23" width="4" height="134" rx="2" fill="#B69CFF"/>
+<text x="48" y="34" fill="#B69CFF" font-family="monospace" font-size="12" letter-spacing="2">03 / BITS2WAVE · FRONTEND &amp; UI/UX</text>
+<text x="48" y="82" fill="#E8EEF9" font-family="monospace" font-size="34" font-weight="bold">HOLDFAST</text>
+<text x="50" y="109" fill="#A8B4C9" font-family="monospace" font-size="11">Critical evidence delivery &amp; verification</text>
+<text x="50" y="137" fill="#45D6FF" font-family="monospace" font-size="11">NOT JUST SENT. PROVEN RECEIVED.</text>
+<g font-family="monospace" font-size="9" text-anchor="middle">
+<rect x="370" y="63" width="92" height="48" rx="6" fill="#14283A" stroke="#45D6FF"/><text x="416" y="83" fill="#E8EEF9">SENDER</text><text x="416" y="97" fill="#A8B4C9" font-size="8">mission + files</text>
+<path d="M462 87H475" stroke="#45D6FF" stroke-width="2"/><path d="M470 82l5 5-5 5" fill="none" stroke="#45D6FF" stroke-width="2"/>
+<rect x="477" y="63" width="112" height="48" rx="6" fill="#241D3A" stroke="#B69CFF"/><text x="533" y="83" fill="#E8EEF9">SCHEDULER</text><text x="533" y="97" fill="#A8B4C9" font-size="8">L0 / L1 / L2</text>
+<path d="M589 87H602" stroke="#B69CFF" stroke-width="2"/><path d="M597 82l5 5-5 5" fill="none" stroke="#B69CFF" stroke-width="2"/>
+<rect x="604" y="63" width="112" height="48" rx="6" fill="#302719" stroke="#FFC66D"/><text x="660" y="83" fill="#E8EEF9">TUS UPLOAD</text><text x="660" y="97" fill="#A8B4C9" font-size="8">resume on retry</text>
+<path d="M716 87H729" stroke="#FFC66D" stroke-width="2"/><path d="M724 82l5 5-5 5" fill="none" stroke="#FFC66D" stroke-width="2"/>
+<rect x="731" y="63" width="102" height="48" rx="6" fill="#142B27" stroke="#6EE7B7"/><text x="782" y="83" fill="#E8EEF9">S3 STORAGE</text><text x="782" y="97" fill="#A8B4C9" font-size="8">evidence files</text>
+<path d="M833 87H846" stroke="#6EE7B7" stroke-width="2"/><path d="M841 82l5 5-5 5" fill="none" stroke="#6EE7B7" stroke-width="2"/>
+<rect x="848" y="63" width="116" height="48" rx="6" fill="#302719" stroke="#FFB86B"/><text x="906" y="83" fill="#E8EEF9">VERIFY</text><text x="906" y="97" fill="#A8B4C9" font-size="8">SHA-256 + receipt</text>
+<path d="M906 111V132H964" fill="none" stroke="#FFB86B" stroke-width="1.5"/>
+<text x="964" y="145" text-anchor="end" fill="#A8B4C9" font-size="8">POSTGRESQL → RECEIVER DASHBOARD</text>
+</g>
+</svg>
