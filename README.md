@@ -2,7 +2,22 @@
 
 <div align="center">
 
-<img src="assets/profile-hero.svg" width="100%" alt="Green terminal-style developer profile banner" />
+<table>
+<tr>
+<td width="48%" valign="middle" align="center">
+<img src="assets/moksh-matrix-portrait.webp" width="100%" alt="Moksh in a green Matrix-style portrait" />
+</td>
+<td width="52%" valign="middle">
+<h2>HELLO, WORLD. I'M</h2>
+<h1>MOKSH KARAMCHANDANI</h1>
+<p><strong>Full Stack Developer · Software Developer</strong></p>
+<p>AI/ML Enthusiast · Cybersecurity Enthusiast</p>
+<p><em>Building, breaking, and learning beyond the code.</em></p>
+<p>Bengaluru, India · NMIT · B.Tech CSE</p>
+<p><strong>Open to collaborations</strong></p>
+</td>
+</tr>
+</table>
 
 <br />
 
