@@ -50,7 +50,7 @@ Full-stack developer and CS student interested in building useful software and u
 
 **Languages**
 
-<img src="assets/ui/languages.svg" width="290" alt="C, Python, JavaScript and SQL" />
+<img src="https://skillicons.dev/icons?i=c,python,js&theme=dark" height="64" alt="C, Python and JavaScript logos" /><br /><img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL logo badge" />
 
 <sub>C · Python · JavaScript · SQL</sub>
 
@@ -59,9 +59,9 @@ Full-stack developer and CS student interested in building useful software and u
 
 **Frontend Engineering**
 
-<img src="assets/ui/frontend.svg" width="290" alt="HTML, CSS and React" />
+<img src="https://skillicons.dev/icons?i=html,css,react,js&theme=dark" height="64" alt="HTML, CSS, React and JavaScript logos" />
 
-<sub>HTML · CSS · React · Responsive UI</sub>
+<sub>HTML · CSS · JavaScript · React · Responsive UI</sub>
 
 </td>
 </tr>
