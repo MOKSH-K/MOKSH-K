@@ -8,13 +8,18 @@
 <img src="assets/moksh-matrix-portrait.webp" width="100%" alt="Moksh in a green Matrix-style portrait" />
 </td>
 <td width="52%" valign="middle">
-<h2>HELLO, WORLD. I'M</h2>
-<h1>MOKSH KARAMCHANDANI</h1>
-<p><strong>Full Stack Developer · Software Developer</strong></p>
-<p>AI/ML Enthusiast · Cybersecurity Enthusiast</p>
-<p><em>Building, breaking, and learning beyond the code.</em></p>
-<p>Bengaluru, India · NMIT · B.Tech CSE</p>
-<p><strong>Open to collaborations</strong></p>
+<img src="assets/ui/name-gradient.svg" width="100%" alt="Hello world, I'm Moksh Karamchandani" />
+<p>
+<img src="https://img.shields.io/badge/FULL--STACK-35D0BA?style=for-the-badge&labelColor=14202B" alt="Full Stack Developer" />
+<img src="https://img.shields.io/badge/SOFTWARE-63A8FF?style=for-the-badge&labelColor=14202B" alt="Software Developer" />
+</p>
+<p>
+<img src="https://img.shields.io/badge/AI%2FML-BB91FF?style=for-the-badge&labelColor=14202B" alt="AI/ML Enthusiast" />
+<img src="https://img.shields.io/badge/CYBERSECURITY-FFB86B?style=for-the-badge&labelColor=14202B" alt="Cybersecurity Enthusiast" />
+</p>
+<p><strong><em>Building, breaking, and learning beyond the code.</em></strong></p>
+<p><img src="https://img.shields.io/badge/BENGALURU-FF8FA3?style=flat-square&labelColor=14202B" alt="Bengaluru" /> <img src="https://img.shields.io/badge/NMIT-63A8FF?style=flat-square&labelColor=14202B" alt="NMIT" /> <img src="https://img.shields.io/badge/B.TECH_CSE-BB91FF?style=flat-square&labelColor=14202B" alt="B.Tech CSE" /></p>
+<p><img src="https://img.shields.io/badge/OPEN_TO_COLLABORATIONS-35D0BA?style=for-the-badge&labelColor=14202B" alt="Open to collaborations" /></p>
 </td>
 </tr>
 </table>
