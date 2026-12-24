@@ -42,6 +42,8 @@
 
 Full-stack developer and CS student interested in building useful software and understanding the systems behind it. I work across frontend development, Python backends, databases and authentication, while exploring AI/ML, LLM applications and cybersecurity. I enjoy learning through building, debugging and taking projects from an idea to a working deployment.
 
+<div align="center">
+
 ## Technical Stack
 
 <table>
@@ -88,6 +90,8 @@ Full-stack developer and CS student interested in building useful software and u
 </table>
 
 **Currently exploring:** Python backend development, Artificial Intelligence & Machine Learning, LLMs, RAG and cybersecurity.
+
+</div>
 
 ## `/dev/lab`
 
