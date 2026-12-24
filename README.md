@@ -70,7 +70,7 @@ Full-stack developer and CS student interested in building useful software and u
 
 **Backend & Databases**
 
-<img src="assets/ui/backend.svg" width="290" alt="Python backend, SQLite, MySQL and PostgreSQL" />
+<img src="https://skillicons.dev/icons?i=python,sqlite,mysql,postgres&theme=dark" height="64" alt="Python, SQLite, MySQL and PostgreSQL logos" />
 
 <sub>Python backend · Authentication · SQL databases</sub>
 
@@ -79,7 +79,7 @@ Full-stack developer and CS student interested in building useful software and u
 
 **Tools & Deployment**
 
-<img src="assets/ui/tools.svg" width="290" alt="Git, GitHub, VS Code and Vercel" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark" height="64" alt="Git, GitHub, Visual Studio Code and Vercel logos" />
 
 <sub>Git · GitHub · VS Code · Vercel</sub>
 
