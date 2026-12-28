@@ -141,6 +141,7 @@ Hackathon project at **Bits2Wave**. Contributed to frontend development and UI/U
 
 <img src="https://github-readme-stats.vercel.app/api?username=MOKSH-K&show_icons=true&theme=transparent&hide_border=true&title_color=45D6FF&icon_color=B69CFF&text_color=E8EEF9&bg_color=0B0F19" width="49%" alt="GitHub statistics" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MOKSH-K&layout=compact&theme=transparent&hide_border=true&title_color=B69CFF&text_color=E8EEF9&bg_color=0B0F19" width="49%" alt="Most used languages" />
+<p><img src="https://skillicons.dev/icons?i=jupyter&theme=dark" height="30" alt="Jupyter Notebook logo" /> <sub>Jupyter Notebook</sub></p>
 
 
 <img src="https://github-profile-trophy.vercel.app/?username=MOKSH-K&theme=onedark&no-frame=true&no-bg=true&row=1&column=6" width="100%" alt="GitHub trophies" />
