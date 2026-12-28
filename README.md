@@ -52,7 +52,7 @@ Full-stack developer and CS student interested in building useful software and u
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=c,python,js&theme=dark" height="64" alt="C, Python and JavaScript logos" /><br /><img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL logo badge" />
+<img src="https://skillicons.dev/icons?i=c,python,js,jupyter&theme=dark" height="64" alt="C, Python, JavaScript and Jupyter Notebook logos" /><br /><img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL logo badge" />
 
 <sub>C · Python · JavaScript · SQL</sub>
 
